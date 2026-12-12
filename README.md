@@ -1310,9 +1310,9 @@ chaos/
 │                         lorenz_scan, plotting, cli
 ├── experiments/          one script per topic; each writes into figures/
 ├── figures/              generated PNGs used in this README
-├── docs/                 data tables written by the experiments, and the site builder
+├── docs/                 data tables written by the experiments
 ├── tests/                pytest suite
-└── .github/workflows/    CI and GitHub Pages
+└── .github/workflows/    CI
 ```
 
 ## 17. References

@@ -19,7 +19,6 @@ include = ["chaos*"]
 
 [tool.ruff]
 line-length = 100
-extend-exclude = ["docs/build_site.py"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
