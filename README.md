@@ -2,8 +2,6 @@
 
 **Author:** Karthik Krishna, IISER Mohali
 
-**Developed jointly with:** Nirbhik Gupta, IISER Mohali. His version of the project is at [github.com/nirbhik-cell/Chaos](https://github.com/nirbhik-cell/Chaos).
-
 **Period:** 2025–2026
 
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
@@ -1374,8 +1372,6 @@ chaos/
 
 ## 19. Credits
 
-This project was developed jointly with Nirbhik Gupta (IISER Mohali). His version is at [github.com/nirbhik-cell/Chaos](https://github.com/nirbhik-cell/Chaos). The sequence of topics follows the IDC402 course (IISER Mohali, 2022).
+To cite: K. Krishna, *Chaos from simple rules: maps, flows and strange attractors*, 2026.
 
-To cite: K. Krishna and N. Gupta, *Chaos from simple rules: maps, flows and strange attractors*, 2026.
-
-© 2026 Karthik Krishna and Nirbhik Gupta. All rights reserved.
+© 2026 Karthik Krishna. All rights reserved.

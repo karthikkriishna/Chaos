@@ -27,8 +27,6 @@ PAGE_URL = f"https://{OWNER.lower()}.github.io/{NAME}/"
 TITLE = "Chaos from simple rules"
 SUBTITLE = "Maps, flows and strange attractors"
 AUTHOR = "Karthik Krishna"
-COAUTHOR = "Nirbhik Gupta"
-COAUTHOR_URL = "https://github.com/nirbhik-cell/Chaos"
 KATEX = "https://cdn.jsdelivr.net/npm/katex@0.16.11/dist"
 
 readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
